@@ -1,0 +1,15 @@
+<svg width="98" height="98" viewBox="0 0 98 98" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_slot_booking_payment_success)">
+<circle cx="49.0012" cy="48.7317" r="49.0637" fill="url(#paint0_linear_slot_booking_payment_success)"/>
+<path d="M21.7422 47.9183L40.4482 66.903L76.2574 30.5596" stroke="white" stroke-width="5.45152" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_slot_booking_payment_success" x1="49.0012" y1="-0.332031" x2="49.0012" y2="97.7954" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0DA500"/>
+<stop offset="1" stop-color="#86D280"/>
+</linearGradient>
+<clipPath id="clip0_slot_booking_payment_success">
+<rect width="98" height="98" fill="white"/>
+</clipPath>
+</defs>
+</svg>

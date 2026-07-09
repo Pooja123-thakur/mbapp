@@ -1,0 +1,22 @@
+# EAS uploads the project directory (not only git). Exclude native build output —
+# especially android/build/generated/autolinking with Windows paths, which breaks Linux CI.
+#
+# Exclude committed android/ios so `prebuild --clean` always generates a fresh native
+# project with current native modules (e.g. @react-native-google-signin).
+
+android/
+ios/
+
+node_modules/
+.expo/
+dist/
+web-build/
+
+android/build/
+android/app/build/
+android/.gradle/
+android/app/.cxx/
+
+ios/build/
+ios/Pods/
+DerivedData/
